@@ -166,11 +166,11 @@ chmod +x codex-doctor-macos
 
 Codex Doctor includes a lightweight web page for Vercel deployments.
 
-Files used by Vercel:
+Vercel uses its current zero-configuration defaults:
 
-- `vercel.json`
-- `public/index.html`
-- `api/health.py`
+- `public/index.html` is served at `/`
+- `api/health.py` is served as `/api/health`
+- No custom `vercel.json` routing is required
 
 Deploy from the GitHub repository:
 
@@ -185,7 +185,7 @@ After deployment:
 - `/` should render the Codex Doctor web page.
 - `/api/health` should return a JSON health response.
 
-If Vercel shows `404 NOT_FOUND`, redeploy after confirming `vercel.json` exists in the repository root.
+If Vercel shows `404 NOT_FOUND`, redeploy after confirming the project root is the repository root and that `public/index.html` exists.
 
 ## Development
 
