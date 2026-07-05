@@ -162,6 +162,31 @@ chmod +x codex-doctor-macos
 ./codex-doctor-macos --fix
 ```
 
+## Deploy to Vercel
+
+Codex Doctor includes a lightweight web page for Vercel deployments.
+
+Files used by Vercel:
+
+- `vercel.json`
+- `public/index.html`
+- `api/health.py`
+
+Deploy from the GitHub repository:
+
+1. Open Vercel and choose **Add New Project**.
+2. Import `shixianli083/codex-doctor`.
+3. Keep the project root as the repository root.
+4. Use the default framework settings.
+5. Click **Deploy**.
+
+After deployment:
+
+- `/` should render the Codex Doctor web page.
+- `/api/health` should return a JSON health response.
+
+If Vercel shows `404 NOT_FOUND`, redeploy after confirming `vercel.json` exists in the repository root.
+
 ## Development
 
 运行测试：

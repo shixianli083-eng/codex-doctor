@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Codex Doctor</title>
+  <meta name="description" content="Codex Doctor is a macOS diagnostic and repair tool for Codex and AI development environments.">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f6f7fb;
+      --panel: #ffffff;
+      --text: #18202f;
+      --muted: #637083;
+      --line: #dfe4ec;
+      --blue: #2457c5;
+      --green: #137333;
+      --shadow: 0 18px 45px rgba(24, 32, 47, 0.10);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.55;
+    }
+
+    main {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 48px 24px;
+    }
+
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 32px;
+      box-shadow: var(--shadow);
+    }
+
+    .logo {
+      margin: 0 0 22px;
+      color: var(--blue);
+      font: 700 13px ui-monospace, SFMono-Regular, Menlo, monospace;
+      white-space: pre;
+      overflow-x: auto;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 7vw, 72px);
+      line-height: 0.95;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 720px;
+      margin: 18px 0 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    a.button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 42px;
+      padding: 0 16px;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 650;
+      background: #fbfcff;
+    }
+
+    a.primary {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: white;
+    }
+
+    section {
+      margin-top: 32px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 22px;
+      letter-spacing: 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .card strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    code {
+      display: block;
+      padding: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+      background: #111827;
+      color: #ecfdf5;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 14px;
+    }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    @media (max-width: 780px) {
+      main {
+        padding: 28px 14px;
+      }
+
+      .hero {
+        padding: 22px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="hero">
+      <pre class="logo">   ______          __              ____             __
+  / ____/___  ____/ /__  _  __    / __ \____  _____/ /_____  _____
+ / /   / __ \/ __  / _ \| |/_/   / / / / __ \/ ___/ __/ __ \/ ___/
+/ /___/ /_/ / /_/ /  __/&gt;  &lt;    / /_/ / /_/ / /__/ /_/ /_/ / /
+\____/\____/\__,_/\___/_/|_|   /_____/\____/\___/\__/\____/_/</pre>
+
+      <h1>Codex Doctor</h1>
+      <p class="subtitle">
+        A macOS diagnostic and repair tool for Codex and AI development environments.
+        It checks CLI tools, desktop apps, API keys, model configuration, local services,
+        and proxy settings.
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="https://github.com/shixianli083/codex-doctor">View on GitHub</a>
+        <a class="button" href="https://github.com/shixianli083/codex-doctor/releases">Download Release</a>
+      </div>
+    </div>
+
+    <section>
+      <h2>What It Checks</h2>
+      <div class="grid">
+        <div class="card"><strong>Codex CLI</strong>Checks whether the local <code style="display:inline;padding:2px 5px;">codex</code> command is available.</div>
+        <div class="card"><strong>AI Tools</strong>Detects ChatGPT Desktop and Claude Code on macOS.</div>
+        <div class="card"><strong>Configuration</strong>Checks Codex config, model settings, API key environment variables, proxies, and local ports.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Quick Start</h2>
+      <code>git clone https://github.com/shixianli083/codex-doctor.git
+cd codex-doctor
+python3 codex_doctor.py</code>
+    </section>
+
+    <section>
+      <h2>Deployment Status</h2>
+      <p class="status">● Vercel web entry is configured.</p>
+    </section>
+  </main>
+</body>
+</html>
